@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lato', Arial, sans-serif;
+    font-weight: 700;
+    color: #000;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.parent {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 40px;
+    min-height: 100vh;
+}
+
+.chart-box {
+    width: 68%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.table-box {
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.chart-box canvas {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+    margin: 0 auto;
+}
+
+h3 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    color: #000;
+    margin: 0 0 18px 0;
+    /* отступ до верхней полосы таблицы */
+}
+
+table,
+th,
+td {
+    border: 1.5px solid #000;
+}
+
+table {
+    width: auto;
+    min-width: 260px;
+    border-collapse: collapse;
+    margin: 0 auto;
+    /* центрирование таблицы */
+    background: #fff;
+}
+
+th,
+td {
+    padding: 7px 14px;
+    text-align: center;
+    /* центрирование текста в ячейках */
+    font-weight: 700;
+    color: #000;
+    font-size: 15px;
+}
+
+th {
+    background: #f5f5f5;
+    font-weight: 800;
+}
+
+.error {
+    color: #c00;
+    font-weight: 700;
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .parent {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .chart-box,
+    .table-box {
+        width: 100%;
+    }
+
+    .chart-box {
+        height: 60vh;
+    }
+}
